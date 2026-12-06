@@ -1,0 +1,6 @@
+﻿quote_id,line_no,row_type,ref_code,quantity,unit_price_cents,amount_cents,rule_id
+Q025,1,line,MEET-ROOM-H12,1,96000,96000,
+Q025,2,line,CATERING-STD,20,5800,116000,
+Q025,3,discount,CATERING-STD,20,0,-3480,R1
+Q025,4,tax,VAT,1,0,12511,R5
+Q025,5,total,TOTAL,0,0,221031,

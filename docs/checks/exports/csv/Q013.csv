@@ -1,0 +1,9 @@
+﻿quote_id,line_no,row_type,ref_code,quantity,unit_price_cents,amount_cents,rule_id
+Q013,1,line,MEET-ROOM-H4,1,48000,48000,
+Q013,2,line,CATERING-STD,20,5800,116000,
+Q013,3,line,AV-PACKAGE,1,76000,76000,
+Q013,4,discount,CATERING-STD,20,0,-3480,R1
+Q013,5,discount,BUNDLE,1,0,-12842,R2
+Q013,6,discount,TIER:platinum,1,0,-11184,R3
+Q013,7,tax,VAT,1,0,12750,R5
+Q013,8,total,TOTAL,0,0,225244,

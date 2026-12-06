@@ -1,0 +1,138 @@
+{
+  "note": "Fictional knowledge base excerpts for offline proposal evaluation.",
+  "documents": [
+    {
+      "id": "kb-001",
+      "title": "制造业会员画像",
+      "topics": [
+        "制造",
+        "产能"
+      ],
+      "sections": [
+        "industry"
+      ]
+    },
+    {
+      "id": "kb-002",
+      "title": "生物医药会员画像",
+      "topics": [
+        "生物医药",
+        "合规"
+      ],
+      "sections": [
+        "industry"
+      ]
+    },
+    {
+      "id": "kb-003",
+      "title": "文旅会员画像",
+      "topics": [
+        "文旅",
+        "客流"
+      ],
+      "sections": [
+        "industry"
+      ]
+    },
+    {
+      "id": "kb-004",
+      "title": "电子材料会员画像",
+      "topics": [
+        "电子材料",
+        "研发"
+      ],
+      "sections": [
+        "industry"
+      ]
+    },
+    {
+      "id": "kb-005",
+      "title": "职业教育会员画像",
+      "topics": [
+        "职业教育",
+        "就业"
+      ],
+      "sections": [
+        "industry"
+      ]
+    },
+    {
+      "id": "kb-006",
+      "title": "食品加工会员画像",
+      "topics": [
+        "食品",
+        "供应链"
+      ],
+      "sections": [
+        "industry"
+      ]
+    },
+    {
+      "id": "kb-007",
+      "title": "法律服务会员画像",
+      "topics": [
+        "法律服务",
+        "案源"
+      ],
+      "sections": [
+        "industry"
+      ]
+    },
+    {
+      "id": "kb-008",
+      "title": "工业设计会员画像",
+      "topics": [
+        "工业设计",
+        "客户"
+      ],
+      "sections": [
+        "industry"
+      ]
+    },
+    {
+      "id": "kb-009",
+      "title": "冷链物流会员画像",
+      "topics": [
+        "物流",
+        "仓储"
+      ],
+      "sections": [
+        "industry"
+      ]
+    },
+    {
+      "id": "kb-010",
+      "title": "现代农业会员画像",
+      "topics": [
+        "农业",
+        "产区"
+      ],
+      "sections": [
+        "industry"
+      ]
+    },
+    {
+      "id": "kb-011",
+      "title": "会员空间服务清单",
+      "topics": [
+        "会议室",
+        "路演厅",
+        "工位"
+      ],
+      "sections": [
+        "fit"
+      ]
+    },
+    {
+      "id": "kb-012",
+      "title": "合规与数据边界",
+      "topics": [
+        "数据",
+        "合规"
+      ],
+      "sections": [
+        "plan"
+      ]
+    }
+  ]
+}

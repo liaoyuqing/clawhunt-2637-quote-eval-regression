@@ -1,0 +1,7 @@
+﻿quote_id,line_no,row_type,ref_code,quantity,unit_price_cents,amount_cents,rule_id
+Q014,1,line,EVENT-HALL,1,880000,880000,
+Q014,2,line,CATERING-STD,100,5800,580000,
+Q014,3,line,AV-PACKAGE,1,76000,76000,
+Q014,4,discount,CATERING-STD,100,0,-17400,R1
+Q014,5,tax,VAT,1,0,91116,R5
+Q014,6,total,TOTAL,0,0,1609716,

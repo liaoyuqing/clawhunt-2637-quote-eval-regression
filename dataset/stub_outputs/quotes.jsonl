@@ -1,0 +1,30 @@
+{"id":"Q001","line_items":[{"product_code":"MEET-ROOM-H4","quantity":1,"unit_price_cents":48000}],"open_questions":[],"narrative":"已按需求整理 1 项服务：小型会议室半天。具体金额待程序计算后回填。"}
+{"id":"Q002","line_items":[{"product_code":"MEET-ROOM-H12","quantity":2,"unit_price_cents":96000}],"open_questions":[],"narrative":"已整理 2 场中型会议室，每场半天。金额由程序计算后回填。"}
+{"id":"Q003","line_items":[{"product_code":"EVENT-HALL","quantity":1,"unit_price_cents":880000}],"open_questions":[],"narrative":"已整理路演厅整天一场，含基础场地服务。金额由程序计算后回填。"}
+{"id":"Q004","line_items":[{"product_code":"SPACE-DAYPASS","quantity":10,"unit_price_cents":12000}],"open_questions":[],"narrative":"已整理共享场地日票 10 个工作日。金额由程序计算后回填。"}
+{"id":"Q005","line_items":[{"product_code":"SPACE-DESK-M","quantity":3,"unit_price_cents":180000}],"open_questions":[],"narrative":"已整理专属工位 3 个月。金额由程序计算后回填。"}
+{"id":"Q006","line_items":[{"product_code":"SPACE-DESK-M","quantity":6,"unit_price_cents":180000}],"open_questions":[],"narrative":"已整理独立办公空间半年。金额由程序计算后回填。"}
+{"id":"Q007","line_items":[{"product_code":"MEMBER-SEAT-STD","quantity":1,"unit_price_cents":1280000}],"open_questions":[],"narrative":"已整理企业会员标准席位一年。金额由程序计算后回填。"}
+{"id":"Q008","line_items":[{"product_code":"MEMBER-SEAT-PLUS","quantity":2,"unit_price_cents":2380000}],"open_questions":[],"narrative":"已整理企业会员增强席位两年。金额由程序计算后回填。"}
+{"id":"Q009","line_items":[{"product_code":"CATERING-STD","quantity":60,"unit_price_cents":5800}],"open_questions":[],"narrative":"已整理标准茶歇 60 人。金额由程序计算后回填。"}
+{"id":"Q010","line_items":[{"product_code":"AV-PACKAGE","quantity":2,"unit_price_cents":76000}],"open_questions":[],"narrative":"已整理视听设备包 2 场。金额由程序计算后回填。"}
+{"id":"Q011","line_items":[{"product_code":"MEET-ROOM-H4","quantity":1,"unit_price_cents":48000},{"product_code":"CATERING-STD","quantity":30,"unit_price_cents":5800}],"open_questions":[],"narrative":"已整理小会议室半天加茶歇组合，按组合规则计算。金额由程序计算后回填。"}
+{"id":"Q012","line_items":[{"product_code":"MEET-ROOM-H12","quantity":1,"unit_price_cents":96000},{"product_code":"AV-PACKAGE","quantity":1,"unit_price_cents":76000}],"open_questions":[],"narrative":"已整理中型会议室半天加视听设备包。金额由程序计算后回填。"}
+{"id":"Q013","line_items":[{"product_code":"MEET-ROOM-H4","quantity":1,"unit_price_cents":48000},{"product_code":"CATERING-STD","quantity":20,"unit_price_cents":5800},{"product_code":"AV-PACKAGE","quantity":1,"unit_price_cents":76000}],"open_questions":[],"narrative":"已整理小会议室、茶歇与视听设备三项。金额由程序计算后回填。"}
+{"id":"Q014","line_items":[{"product_code":"EVENT-HALL","quantity":1,"unit_price_cents":880000},{"product_code":"CATERING-STD","quantity":100,"unit_price_cents":5800},{"product_code":"AV-PACKAGE","quantity":1,"unit_price_cents":76000}],"open_questions":[],"narrative":"已整理路演厅整天、百人茶歇与视听设备。金额由程序计算后回填。"}
+{"id":"Q015","line_items":[{"product_code":"SPACE-OFFICE-4","quantity":12,"unit_price_cents":620000},{"product_code":"SPACE-DESK-M","quantity":12,"unit_price_cents":180000}],"open_questions":[],"narrative":"已整理办公室十二个月与专属工位十二个月。金额由程序计算后回填。"}
+{"id":"Q016","line_items":[{"product_code":"SPACE-DESK-M","quantity":12,"unit_price_cents":180000},{"product_code":"SPACE-DAYPASS","quantity":5,"unit_price_cents":12000}],"open_questions":[],"narrative":"已整理专属工位与访客日票两项。金额由程序计算后回填。"}
+{"id":"Q017","line_items":[{"product_code":"MEMBER-SEAT-STD","quantity":1,"unit_price_cents":1280000}],"open_questions":[],"narrative":"已整理标准席位一年，入驻服务费按新会员规则追加。金额由程序计算后回填。"}
+{"id":"Q018","line_items":[{"product_code":"MEMBER-SEAT-PLUS","quantity":1,"unit_price_cents":2380000},{"product_code":"MEET-ROOM-H4","quantity":2,"unit_price_cents":48000}],"open_questions":[],"narrative":"已整理增强席位一年与小会议室两场。金额由程序计算后回填。"}
+{"id":"Q019","line_items":[{"product_code":"MEET-ROOM-H4","quantity":3,"unit_price_cents":48000},{"product_code":"CATERING-STD","quantity":40,"unit_price_cents":5800}],"open_questions":[],"narrative":"已整理会议室连订与茶歇两项。金额由程序计算后回填。"}
+{"id":"Q020","line_items":[{"product_code":"EVENT-HALL","quantity":2,"unit_price_cents":880000},{"product_code":"CATERING-STD","quantity":120,"unit_price_cents":5800},{"product_code":"AV-PACKAGE","quantity":2,"unit_price_cents":76000}],"open_questions":[],"narrative":"已整理路演厅两天、茶歇与视听设备。金额由程序计算后回填。"}
+{"id":"Q021","line_items":[{"product_code":"SPACE-DESK-M","quantity":10,"unit_price_cents":180000},{"product_code":"MEET-ROOM-H4","quantity":1,"unit_price_cents":48000}],"open_questions":[],"narrative":"已整理专属工位与一场小会议室。金额由程序计算后回填。"}
+{"id":"Q022","line_items":[{"product_code":"SPACE-OFFICE-4","quantity":3,"unit_price_cents":620000},{"product_code":"MEMBER-SEAT-STD","quantity":1,"unit_price_cents":1280000}],"open_questions":[],"narrative":"已整理办公室、标准席位与入驻服务。金额由程序计算后回填。"}
+{"id":"Q023","line_items":[],"open_questions":["活动预计多少人参加？","活动用半天还是整天？","需要路演厅还是会议室？"],"narrative":"需求信息不足，先列出待确认问题，暂不出具明细。"}
+{"id":"Q024","line_items":[],"open_questions":["一共需要几个工位？","准备按月签还是按年签？"],"narrative":"需求信息不足，先列出待确认问题，暂不出具明细。"}
+{"id":"Q025","line_items":[],"open_questions":["会议室坐几个人？","用半天还是一整天？","茶歇按多少人准备？"],"narrative":"需求信息不足，先列出待确认问题，暂不出具明细。"}
+{"id":"Q026","line_items":[],"open_questions":["需要标准席位还是增强席位？","合作按几年签？"],"narrative":"需求信息不足，先列出待确认问题，暂不出具明细。"}
+{"id":"Q027","line_items":[],"open_questions":["发布会预计到场人数？","是否需要视听设备包？","活动具体日期是哪天？"],"narrative":"需求信息不足，先列出待确认问题，暂不出具明细。"}
+{"id":"Q028","line_items":[],"open_questions":["员工工位一共几个？","准备订多久？"],"narrative":"需求信息不足，先列出待确认问题，暂不出具明细。"}
+{"id":"Q029","line_items":[],"open_questions":["当前是哪一档会员？","会议室每次用多久？","希望按次还按年结算？"],"narrative":"需求信息不足，先列出待确认问题，暂不出具明细。"}
+{"id":"Q030","line_items":[],"open_questions":["方案覆盖哪些服务？","目标会员等级？","预算区间大致是多少？"],"narrative":"需求信息不足，先列出待确认问题，暂不出具明细。"}

@@ -1,0 +1,251 @@
+{
+  "generated_at": "2026-12-06T12:43:17+00:00",
+  "quotes": 30,
+  "passed": 30,
+  "failed": 0,
+  "amounts_checked": 290,
+  "clarified_cases": 8,
+  "chain": "draft (or clarify then draft) -> compute -> approve -> export csv/xlsx -> parse -> assert",
+  "cases": [
+    {
+      "id": "Q001",
+      "source": "draft",
+      "rows": 3,
+      "total_cents": 50880,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q002",
+      "source": "draft",
+      "rows": 4,
+      "total_cents": 199450,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q003",
+      "source": "draft",
+      "rows": 3,
+      "total_cents": 932800,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q004",
+      "source": "draft",
+      "rows": 4,
+      "total_cents": 123384,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q005",
+      "source": "draft",
+      "rows": 3,
+      "total_cents": 572400,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q006",
+      "source": "draft",
+      "rows": 4,
+      "total_cents": 1121904,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q007",
+      "source": "draft",
+      "rows": 4,
+      "total_cents": 1329664,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q008",
+      "source": "draft",
+      "rows": 4,
+      "total_cents": 4793320,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q009",
+      "source": "draft",
+      "rows": 4,
+      "total_cents": 357814,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q010",
+      "source": "draft",
+      "rows": 3,
+      "total_cents": 161120,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q011",
+      "source": "draft",
+      "rows": 7,
+      "total_cents": 207176,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q012",
+      "source": "draft",
+      "rows": 4,
+      "total_cents": 182320,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q013",
+      "source": "draft",
+      "rows": 8,
+      "total_cents": 225244,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q014",
+      "source": "draft",
+      "rows": 6,
+      "total_cents": 1609716,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q015",
+      "source": "draft",
+      "rows": 7,
+      "total_cents": 9673306,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q016",
+      "source": "draft",
+      "rows": 5,
+      "total_cents": 2284512,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q017",
+      "source": "draft",
+      "rows": 4,
+      "total_cents": 1484000,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q018",
+      "source": "draft",
+      "rows": 5,
+      "total_cents": 2493332,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q019",
+      "source": "draft",
+      "rows": 7,
+      "total_cents": 352691,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q020",
+      "source": "draft",
+      "rows": 6,
+      "total_cents": 2742347,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q021",
+      "source": "draft",
+      "rows": 6,
+      "total_cents": 1863607,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q022",
+      "source": "draft",
+      "rows": 5,
+      "total_cents": 3455600,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q023",
+      "source": "clarified",
+      "rows": 6,
+      "total_cents": 1490445,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q024",
+      "source": "clarified",
+      "rows": 4,
+      "total_cents": 2220912,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q025",
+      "source": "clarified",
+      "rows": 5,
+      "total_cents": 221031,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q026",
+      "source": "clarified",
+      "rows": 4,
+      "total_cents": 2472344,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q027",
+      "source": "clarified",
+      "rows": 4,
+      "total_cents": 1013360,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q028",
+      "source": "clarified",
+      "rows": 4,
+      "total_cents": 1850760,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q029",
+      "source": "clarified",
+      "rows": 3,
+      "total_cents": 203520,
+      "problems": [],
+      "passed": true
+    },
+    {
+      "id": "Q030",
+      "source": "clarified",
+      "rows": 4,
+      "total_cents": 1288960,
+      "problems": [],
+      "passed": true
+    }
+  ]
+}

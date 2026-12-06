@@ -1,0 +1,4 @@
+# No third-party runtime dependencies.
+# The evaluator, the pricing engine, the XLSX writer/reader and the tests use the
+# Python 3.11 standard library only. openpyxl is optional and only used by one
+# test as a third-party compatibility check (skipped when it is absent).

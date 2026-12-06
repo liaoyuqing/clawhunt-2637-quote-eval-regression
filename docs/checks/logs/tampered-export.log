@@ -1,0 +1,5 @@
+case: Q001
+tampered first line amount: 48000 -> 48001 cents
+problem: csv_row_1 [1, 'line', 'MEET-ROOM-H4', 1, 48000, 48001, ''] != [1, 'line', 'MEET-ROOM-H4', 1, 48000, 48000, '']
+problems: 1
+EXPECTED: the one-cent tamper is reported as a diff

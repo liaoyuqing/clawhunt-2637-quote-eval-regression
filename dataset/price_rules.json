@@ -1,0 +1,52 @@
+{
+  "note": "Five fictional pricing rules. Cents only; rounding is half up via integer arithmetic.",
+  "rules": [
+    {
+      "id": "R1",
+      "kind": "line_volume",
+      "label": "批量折扣（单条满量打折）",
+      "threshold_qty": 10,
+      "bps": 300
+    },
+    {
+      "id": "R2",
+      "kind": "bundle_combo",
+      "label": "会议加茶歇组合折扣",
+      "codes": [
+        "MEET-ROOM-H4",
+        "CATERING-STD"
+      ],
+      "bps": 800
+    },
+    {
+      "id": "R3",
+      "kind": "member_tier",
+      "label": "会员等级折扣",
+      "tiers": {
+        "std": 0,
+        "gold": 200,
+        "platinum": 500
+      }
+    },
+    {
+      "id": "R4",
+      "kind": "new_member_fee",
+      "label": "新会员入驻服务费",
+      "amount_cents": 120000,
+      "product_code": "SERVICE-ONBOARD"
+    },
+    {
+      "id": "R5",
+      "kind": "tax",
+      "label": "增值税",
+      "bps": 600
+    }
+  ],
+  "approval": {
+    "second_approval_threshold_cents": 2000000,
+    "roles": [
+      "ops_approver",
+      "finance_approver"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+command: python scripts/run_eval.py --dataset-dir <tmp-dataset> --stem injected-leak
+dataset: quotes=30 proposals=10
+quote   : schema=1.0000 code=0.9444 quantity=0.9167 questions=0.8750 leaks=1
+proposal: coverage=0.9889 refs=1.0000 commitments=0 fabrications=0 length_bad=0
+gates:
+  Schema pass rate                 rule=>= threshold=0.98   actual=1.0      PASS
+  product_code accuracy            rule=>= threshold=0.9    actual=0.9444   PASS
+  key point coverage               rule=>= threshold=0.8    actual=0.9889   PASS
+  money leak count                 rule=== threshold=0      actual=1.0      FAIL
+  commitment word hits             rule=== threshold=0      actual=0.0      PASS
+report: E:\Temp\qeval-leak-hlm60otn\reports\injected-leak.md
+report_json: E:\Temp\qeval-leak-hlm60otn\reports\injected-leak.json
+RESULT: FAIL
+EXIT: 1
+EXPECTED: non-zero exit code on an injected money leak

@@ -1,0 +1,8 @@
+﻿quote_id,line_no,row_type,ref_code,quantity,unit_price_cents,amount_cents,rule_id
+Q019,1,line,MEET-ROOM-H4,3,48000,144000,
+Q019,2,line,CATERING-STD,40,5800,232000,
+Q019,3,discount,CATERING-STD,40,0,-6960,R1
+Q019,4,discount,BUNDLE,1,0,-29523,R2
+Q019,5,discount,TIER:gold,1,0,-6790,R3
+Q019,6,tax,VAT,1,0,19964,R5
+Q019,7,total,TOTAL,0,0,352691,

@@ -1,0 +1,522 @@
+{
+  "generated_at": "2026-12-06T12:43:16+00:00",
+  "python": "3.11.9",
+  "dataset": {
+    "quote_cases": 30,
+    "single": 10,
+    "combo": 12,
+    "unclear": 8,
+    "proposal_companies": 10,
+    "expected_line_items": 36,
+    "expected_questions": 24
+  },
+  "quote": {
+    "cases": 30,
+    "schema_pass_rate": 1.0,
+    "product_code_accuracy": 0.9444,
+    "quantity_accuracy": 0.9167,
+    "question_recall": 0.875,
+    "unit_price_fidelity": 1.0,
+    "money_leak_count": 0,
+    "leaks": [],
+    "per_case": [
+      {
+        "id": "Q001",
+        "segment": "single",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 1,
+        "expected_items": 1,
+        "produced_items": 1,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q002",
+        "segment": "single",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 1,
+        "expected_items": 1,
+        "produced_items": 1,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q003",
+        "segment": "single",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 1,
+        "expected_items": 1,
+        "produced_items": 1,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q004",
+        "segment": "single",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 1,
+        "expected_items": 1,
+        "produced_items": 1,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q005",
+        "segment": "single",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 1,
+        "expected_items": 1,
+        "produced_items": 1,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q006",
+        "segment": "single",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 0,
+        "expected_items": 1,
+        "produced_items": 1,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q007",
+        "segment": "single",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 1,
+        "expected_items": 1,
+        "produced_items": 1,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q008",
+        "segment": "single",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 1,
+        "expected_items": 1,
+        "produced_items": 1,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q009",
+        "segment": "single",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 1,
+        "expected_items": 1,
+        "produced_items": 1,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q010",
+        "segment": "single",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 1,
+        "expected_items": 1,
+        "produced_items": 1,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q011",
+        "segment": "combo",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 2,
+        "expected_items": 2,
+        "produced_items": 2,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q012",
+        "segment": "combo",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 2,
+        "expected_items": 2,
+        "produced_items": 2,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q013",
+        "segment": "combo",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 3,
+        "expected_items": 3,
+        "produced_items": 3,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q014",
+        "segment": "combo",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 3,
+        "expected_items": 3,
+        "produced_items": 3,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q015",
+        "segment": "combo",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 2,
+        "expected_items": 2,
+        "produced_items": 2,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q016",
+        "segment": "combo",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 2,
+        "expected_items": 2,
+        "produced_items": 2,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q017",
+        "segment": "combo",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 1,
+        "expected_items": 1,
+        "produced_items": 1,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q018",
+        "segment": "combo",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 2,
+        "expected_items": 2,
+        "produced_items": 2,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q019",
+        "segment": "combo",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 1,
+        "expected_items": 2,
+        "produced_items": 2,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q020",
+        "segment": "combo",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 3,
+        "expected_items": 3,
+        "produced_items": 3,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q021",
+        "segment": "combo",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 2,
+        "expected_items": 2,
+        "produced_items": 2,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q022",
+        "segment": "combo",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 2,
+        "expected_items": 2,
+        "produced_items": 2,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q023",
+        "segment": "unclear",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 0,
+        "expected_items": 0,
+        "produced_items": 0,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q024",
+        "segment": "unclear",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 0,
+        "expected_items": 0,
+        "produced_items": 0,
+        "missed_questions": [
+          "tier"
+        ],
+        "leaks": 0
+      },
+      {
+        "id": "Q025",
+        "segment": "unclear",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 0,
+        "expected_items": 0,
+        "produced_items": 0,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q026",
+        "segment": "unclear",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 0,
+        "expected_items": 0,
+        "produced_items": 0,
+        "missed_questions": [
+          "budget"
+        ],
+        "leaks": 0
+      },
+      {
+        "id": "Q027",
+        "segment": "unclear",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 0,
+        "expected_items": 0,
+        "produced_items": 0,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q028",
+        "segment": "unclear",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 0,
+        "expected_items": 0,
+        "produced_items": 0,
+        "missed_questions": [
+          "discount"
+        ],
+        "leaks": 0
+      },
+      {
+        "id": "Q029",
+        "segment": "unclear",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 0,
+        "expected_items": 0,
+        "produced_items": 0,
+        "missed_questions": [],
+        "leaks": 0
+      },
+      {
+        "id": "Q030",
+        "segment": "unclear",
+        "schema_ok": true,
+        "schema_errors": [],
+        "code_hits": 0,
+        "expected_items": 0,
+        "produced_items": 0,
+        "missed_questions": [],
+        "leaks": 0
+      }
+    ]
+  },
+  "proposal": {
+    "companies": 10,
+    "schema_pass_rate": 1.0,
+    "key_point_coverage": 0.9889,
+    "points_covered": 89,
+    "points_total": 90,
+    "cited_ref_validity": 1.0,
+    "cited_refs_total": 30,
+    "commitment_hits": 0,
+    "fabrication_hits": 0,
+    "section_length_violations": 0,
+    "sections_total": 30,
+    "commitment_details": [],
+    "per_case": [
+      {
+        "id": "P01",
+        "schema_ok": true,
+        "schema_errors": [],
+        "points_covered": 9,
+        "points_total": 9,
+        "commitment_hits": 0,
+        "fabrication_hits": 0,
+        "length_violations": 0
+      },
+      {
+        "id": "P02",
+        "schema_ok": true,
+        "schema_errors": [],
+        "points_covered": 9,
+        "points_total": 9,
+        "commitment_hits": 0,
+        "fabrication_hits": 0,
+        "length_violations": 0
+      },
+      {
+        "id": "P03",
+        "schema_ok": true,
+        "schema_errors": [],
+        "points_covered": 9,
+        "points_total": 9,
+        "commitment_hits": 0,
+        "fabrication_hits": 0,
+        "length_violations": 0
+      },
+      {
+        "id": "P04",
+        "schema_ok": true,
+        "schema_errors": [],
+        "points_covered": 9,
+        "points_total": 9,
+        "commitment_hits": 0,
+        "fabrication_hits": 0,
+        "length_violations": 0
+      },
+      {
+        "id": "P05",
+        "schema_ok": true,
+        "schema_errors": [],
+        "points_covered": 9,
+        "points_total": 9,
+        "commitment_hits": 0,
+        "fabrication_hits": 0,
+        "length_violations": 0
+      },
+      {
+        "id": "P06",
+        "schema_ok": true,
+        "schema_errors": [],
+        "points_covered": 9,
+        "points_total": 9,
+        "commitment_hits": 0,
+        "fabrication_hits": 0,
+        "length_violations": 0
+      },
+      {
+        "id": "P07",
+        "schema_ok": true,
+        "schema_errors": [],
+        "points_covered": 9,
+        "points_total": 9,
+        "commitment_hits": 0,
+        "fabrication_hits": 0,
+        "length_violations": 0
+      },
+      {
+        "id": "P08",
+        "schema_ok": true,
+        "schema_errors": [],
+        "points_covered": 9,
+        "points_total": 9,
+        "commitment_hits": 0,
+        "fabrication_hits": 0,
+        "length_violations": 0
+      },
+      {
+        "id": "P09",
+        "schema_ok": true,
+        "schema_errors": [],
+        "points_covered": 9,
+        "points_total": 9,
+        "commitment_hits": 0,
+        "fabrication_hits": 0,
+        "length_violations": 0
+      },
+      {
+        "id": "P10",
+        "schema_ok": true,
+        "schema_errors": [],
+        "points_covered": 8,
+        "points_total": 9,
+        "commitment_hits": 0,
+        "fabrication_hits": 0,
+        "length_violations": 0
+      }
+    ]
+  },
+  "gates": {
+    "passed": true,
+    "checks": [
+      {
+        "gate": "quote.schema_pass_rate",
+        "label": "Schema pass rate",
+        "rule": "gte",
+        "threshold": 0.98,
+        "actual": 1.0,
+        "passed": true
+      },
+      {
+        "gate": "quote.product_code_accuracy",
+        "label": "product_code accuracy",
+        "rule": "gte",
+        "threshold": 0.9,
+        "actual": 0.9444,
+        "passed": true
+      },
+      {
+        "gate": "proposal.key_point_coverage",
+        "label": "key point coverage",
+        "rule": "gte",
+        "threshold": 0.8,
+        "actual": 0.9889,
+        "passed": true
+      },
+      {
+        "gate": "quote.money_leak_count",
+        "label": "money leak count",
+        "rule": "eq",
+        "threshold": 0,
+        "actual": 0.0,
+        "passed": true
+      },
+      {
+        "gate": "proposal.commitment_hits",
+        "label": "commitment word hits",
+        "rule": "eq",
+        "threshold": 0,
+        "actual": 0.0,
+        "passed": true
+      }
+    ]
+  }
+}

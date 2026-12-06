@@ -1,0 +1,8 @@
+﻿quote_id,line_no,row_type,ref_code,quantity,unit_price_cents,amount_cents,rule_id
+Q015,1,line,SPACE-OFFICE-4,12,620000,7440000,
+Q015,2,line,SPACE-DESK-M,12,180000,2160000,
+Q015,3,discount,SPACE-OFFICE-4,12,0,-223200,R1
+Q015,4,discount,SPACE-DESK-M,12,0,-64800,R1
+Q015,5,discount,TIER:gold,1,0,-186240,R3
+Q015,6,tax,VAT,1,0,547546,R5
+Q015,7,total,TOTAL,0,0,9673306,

@@ -1,0 +1,71 @@
+{
+  "note": "Fictional catalog for offline evaluation only. All prices are integer cents.",
+  "products": [
+    {
+      "code": "SPACE-DAYPASS",
+      "name": "共享场地日票",
+      "unit": "天",
+      "unit_price_cents": 12000
+    },
+    {
+      "code": "SPACE-DESK-M",
+      "name": "专属工位（月）",
+      "unit": "月",
+      "unit_price_cents": 180000
+    },
+    {
+      "code": "SPACE-OFFICE-4",
+      "name": "四人独立办公室（月）",
+      "unit": "月",
+      "unit_price_cents": 620000
+    },
+    {
+      "code": "MEET-ROOM-H4",
+      "name": "小型会议室·4 人·半天",
+      "unit": "半天",
+      "unit_price_cents": 48000
+    },
+    {
+      "code": "MEET-ROOM-H12",
+      "name": "中型会议室·12 人·半天",
+      "unit": "半天",
+      "unit_price_cents": 96000
+    },
+    {
+      "code": "EVENT-HALL",
+      "name": "路演厅·120 人·整天",
+      "unit": "天",
+      "unit_price_cents": 880000
+    },
+    {
+      "code": "CATERING-STD",
+      "name": "标准茶歇",
+      "unit": "人",
+      "unit_price_cents": 5800
+    },
+    {
+      "code": "AV-PACKAGE",
+      "name": "视听设备包",
+      "unit": "场",
+      "unit_price_cents": 76000
+    },
+    {
+      "code": "MEMBER-SEAT-STD",
+      "name": "企业会员席位·标准（年）",
+      "unit": "年",
+      "unit_price_cents": 1280000
+    },
+    {
+      "code": "MEMBER-SEAT-PLUS",
+      "name": "企业会员席位·增强（年）",
+      "unit": "年",
+      "unit_price_cents": 2380000
+    },
+    {
+      "code": "SERVICE-ONBOARD",
+      "name": "新会员入驻服务（仅由规则 R4 触发）",
+      "unit": "次",
+      "unit_price_cents": 120000
+    }
+  ]
+}

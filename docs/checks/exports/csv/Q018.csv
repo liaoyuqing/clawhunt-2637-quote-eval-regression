@@ -1,0 +1,6 @@
+﻿quote_id,line_no,row_type,ref_code,quantity,unit_price_cents,amount_cents,rule_id
+Q018,1,line,MEMBER-SEAT-PLUS,1,2380000,2380000,
+Q018,2,line,MEET-ROOM-H4,2,48000,96000,
+Q018,3,discount,TIER:platinum,1,0,-123800,R3
+Q018,4,tax,VAT,1,0,141132,R5
+Q018,5,total,TOTAL,0,0,2493332,

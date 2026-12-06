@@ -1,0 +1,5 @@
+﻿quote_id,line_no,row_type,ref_code,quantity,unit_price_cents,amount_cents,rule_id
+Q026,1,line,MEMBER-SEAT-PLUS,1,2380000,2380000,
+Q026,2,discount,TIER:gold,1,0,-47600,R3
+Q026,3,tax,VAT,1,0,139944,R5
+Q026,4,total,TOTAL,0,0,2472344,

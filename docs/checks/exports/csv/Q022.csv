@@ -1,0 +1,6 @@
+﻿quote_id,line_no,row_type,ref_code,quantity,unit_price_cents,amount_cents,rule_id
+Q022,1,line,SPACE-OFFICE-4,3,620000,1860000,
+Q022,2,line,MEMBER-SEAT-STD,1,1280000,1280000,
+Q022,3,fee,SERVICE-ONBOARD,1,120000,120000,R4
+Q022,4,tax,VAT,1,0,195600,R5
+Q022,5,total,TOTAL,0,0,3455600,

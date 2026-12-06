@@ -1,0 +1,5 @@
+﻿quote_id,line_no,row_type,ref_code,quantity,unit_price_cents,amount_cents,rule_id
+Q004,1,line,SPACE-DAYPASS,10,12000,120000,
+Q004,2,discount,SPACE-DAYPASS,10,0,-3600,R1
+Q004,3,tax,VAT,1,0,6984,R5
+Q004,4,total,TOTAL,0,0,123384,
